@@ -1,0 +1,7 @@
+studio/__pycache__/
+studio/tmp/
+studio/samples/
+studio/tools/
+studio/analysis/
+studio/tracks/
+Observatory/*.zip
